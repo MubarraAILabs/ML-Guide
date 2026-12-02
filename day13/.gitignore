@@ -1,0 +1,18 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Optional: generated model artifacts
+# Keep the model locally, but decide whether to track it in Git.
